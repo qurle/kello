@@ -1,0 +1,41 @@
+{
+	"telegramId": 342,
+	"date": "2026-11-01T13:46:30.000Z",
+	"tags": [
+		"inspiration",
+		"ui",
+		"beyond-design"
+	],
+	"text": {
+		"ru": "Я всегда был фанатом AIMP (он, кстати, до сих пор обновляется), но эта веб-реализация Winamp — круто! Такая используется <a href=\"https://archive.org/details/OTRR_Dangerously_Yours_Singles?webamp=default\">в</a> <a href=\"https://archive.org/details/OTRR_Dangerously_Yours_Singles?webamp=default\">интернет-архиве</a>.<br><br>Ещё есть <a href=\"https://skins.webamp.org/\">музей скинов</a> — на веб-версию можно применить любой.",
+		"en": "I&#39;ve always been a fan of AIMP (it&#39;s still being updated, by the way), but this Winamp web implementation is awesome! This is the one used <a href=\"https://archive.org/details/OTRR_Dangerously_Yours_Singles?webamp=default\">by</a> <a href=\"https://archive.org/details/OTRR_Dangerously_Yours_Singles?webamp=default\">the Internet Archive</a>.<br><br>There is also <a href=\"https://skins.webamp.org/\">a museum of skins</a> - you can apply any one to the web version."
+	},
+	"sourceHash": "5fdb8798708d30b22ec662a34be3f2a35c72fa9971d865e1bc329f110cdf1995",
+	"link": "https://webamp.org/",
+	"media": [
+		{
+			"type": "image",
+			"messageId": 342,
+			"file": "342/1",
+			"width": 2560,
+			"height": 1393,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 343,
+			"file": "342/2",
+			"width": 2560,
+			"height": 1398,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 344,
+			"file": "342/3",
+			"width": 2500,
+			"height": 1160,
+			"full": true
+		}
+	]
+}
