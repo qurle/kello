@@ -3,6 +3,7 @@ export const strings = {
 	en: {
 		description: 'notes on design, interfaces and tools, from the telegram channel the_kello.',
 		path: '/',
+		currentLang: 'en',
 		switchTo: 'ru',
 		switchLabel: 'русская версия',
 		theme: { auto: 'auto', light: 'light', dark: 'dark' },
@@ -23,6 +24,7 @@ export const strings = {
 	ru: {
 		description: 'заметки о дизайне, интерфейсах и инструментах из телеграм-канала the_kello.',
 		path: '/ru',
+		currentLang: 'ру',
 		switchTo: 'en',
 		switchLabel: 'english version',
 		theme: { auto: 'авто', light: 'светлая', dark: 'тёмная' },
