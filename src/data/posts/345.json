@@ -1,0 +1,23 @@
+{
+	"telegramId": 345,
+	"date": "2026-11-29T12:55:52.000Z",
+	"tags": [
+		"inspiration",
+		"ui"
+	],
+	"text": {
+		"ru": "Если в игре Zero Parades проскроллить к старым диалогам, часть слов будет стёрта, будто их забыли.",
+		"en": "In the game Zero Parades, if you scroll to old dialogues, some of the words will be erased, as if they had been forgotten."
+	},
+	"sourceHash": "15389a04cba1e0245b7b5657a01443e60557ee583e834b797d2b62540f639bb0",
+	"media": [
+		{
+			"type": "image",
+			"messageId": 345,
+			"file": "345/1",
+			"width": 1280,
+			"height": 894,
+			"full": true
+		}
+	]
+}
