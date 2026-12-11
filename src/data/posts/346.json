@@ -1,0 +1,64 @@
+{
+	"telegramId": 346,
+	"date": "2026-12-10T12:34:24.000Z",
+	"tags": [
+		"inspiration",
+		"ui"
+	],
+	"text": {
+		"ru": "Fors делает музыкальные плагины. Очень нравятся необычные технические метафоры в контролах.",
+		"en": "Fors makes music plugins. I really like unusual technical metaphors in controls."
+	},
+	"sourceHash": "284997dcf04f477f40b0cfaddb3ef0f17e0b9cdb430c4d090a90117db4835472",
+	"link": "https://fors.fm/",
+	"media": [
+		{
+			"type": "image",
+			"messageId": 346,
+			"file": "346/1",
+			"width": 2560,
+			"height": 1440,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 347,
+			"file": "346/2",
+			"width": 2560,
+			"height": 1562,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 348,
+			"file": "346/3",
+			"width": 2560,
+			"height": 923,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 349,
+			"file": "346/4",
+			"width": 2560,
+			"height": 2451,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 350,
+			"file": "346/5",
+			"width": 2560,
+			"height": 1920,
+			"full": true
+		},
+		{
+			"type": "image",
+			"messageId": 351,
+			"file": "346/6",
+			"width": 2560,
+			"height": 2560,
+			"full": true
+		}
+	]
+}
